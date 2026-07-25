@@ -1,0 +1,2192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chidera Eneh | Portfolio| Titian in Structural & Architectural Engineer | </title>
+    <meta name="description" content="Chidera Eneh — Structural Engineer, Architectural Designer & Project Consultant. 15+ years of engineering excellence across Africa.">
+    <meta property="og:title" content="Chidera Eneh | Engineering Portfolio">
+    <meta property="og:description" content="Structural Engineer, Architectural Designer & Project Consultant. Premium engineering services for high-value construction projects.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1581094794329-c8112a89f12e?w=1200&h=630&fit=crop">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Chidera Eneh",
+            "jobTitle": "Structural Engineer & Architectural Designer",
+            "url": "https://chideraeneh.com",
+            "knowsAbout": ["Structural Engineering", "Architectural Design", "Construction Management", "BIM"],
+            "affiliation": { "@type": "Organization", "name": "NSE, COREN, NIA" }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --deep-navy: #0a1628;
+            --charcoal: #1a1f2e;
+            --white: #ffffff;
+            --light-gray: #e8ecf1;
+            --engineering-orange: #f47920;
+            --gold: #c9a84c;
+            --steel-blue: #5b7fa5;
+            --glass-bg: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(255, 255, 255, 0.08);
+            --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+            --text-primary: #ffffff;
+            --text-secondary: #b0b8c4;
+            --text-muted: #6b7280;
+            --surface: #111827;
+            --surface-elevated: #1a2235;
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --radius-xl: 32px;
+            --transition: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .light-mode {
+            --deep-navy: #f8fafc;
+            --charcoal: #ffffff;
+            --white: #0a1628;
+            --light-gray: #374151;
+            --glass-bg: rgba(0, 0, 0, 0.02);
+            --glass-border: rgba(0, 0, 0, 0.06);
+            --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+            --text-primary: #0a1628;
+            --text-secondary: #4b5563;
+            --text-muted: #9ca3af;
+            --surface: #ffffff;
+            --surface-elevated: #f1f5f9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--deep-navy);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+            transition: background 0.5s, color 0.5s;
+        }
+
+        /* Smooth scroll container */
+        .smooth-scroll {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow-y: auto;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 1rem 3rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(10, 22, 40, 0.75);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--glass-border);
+            transition: all var(--transition);
+        }
+        .light-mode .navbar {
+            background: rgba(255, 255, 255, 0.75);
+        }
+        .navbar.scrolled {
+            padding: 0.7rem 3rem;
+            box-shadow: var(--glass-shadow);
+        }
+        .nav-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .nav-logo .logo-dot {
+            width: 10px;
+            height: 10px;
+            background: var(--engineering-orange);
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+            transition: color 0.3s;
+            position: relative;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--engineering-orange);
+            transition: width 0.3s;
+        }
+        .nav-links a:hover {
+            color: var(--text-primary);
+        }
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        .theme-toggle {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            color: var(--text-primary);
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            transition: all var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+        .theme-toggle:hover {
+            background: var(--engineering-orange);
+            border-color: var(--engineering-orange);
+            color: #fff;
+        }
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text-primary);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 6rem 3rem 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+        }
+        .hero-bg .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(120px);
+            opacity: 0.3;
+            animation: floatOrb 12s infinite ease-in-out;
+        }
+        .hero-bg .orb-1 {
+            width: 500px;
+            height: 500px;
+            background: var(--engineering-orange);
+            top: -150px;
+            right: -100px;
+            animation-delay: 0s;
+        }
+        .hero-bg .orb-2 {
+            width: 400px;
+            height: 400px;
+            background: var(--steel-blue);
+            bottom: -100px;
+            left: -80px;
+            animation-delay: -4s;
+        }
+        .hero-bg .orb-3 {
+            width: 300px;
+            height: 300px;
+            background: var(--gold);
+            top: 50%;
+            left: 40%;
+            animation-delay: -8s;
+        }
+        @keyframes floatOrb {
+            0%,
+            100% {
+                transform: translate(0, 0) scale(1);
+            }
+            25% {
+                transform: translate(40px, -30px) scale(1.1);
+            }
+            50% {
+                transform: translate(-20px, 20px) scale(0.9);
+            }
+            75% {
+                transform: translate(-30px, -40px) scale(1.05);
+            }
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            max-width: 1300px;
+            margin: 0 auto;
+            width: 100%;
+            align-items: center;
+        }
+        .hero-text h4 {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--engineering-orange);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+        .hero-text h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.5rem;
+            font-weight: 800;
+            line-height: 1.05;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.03em;
+        }
+        .hero-text h1 .highlight {
+            color: var(--engineering-orange);
+            position: relative;
+        }
+        .hero-text h2 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+            letter-spacing: 0.03em;
+        }
+        .hero-text .tagline {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            max-width: 500px;
+        }
+        .hero-stats {
+            display: flex;
+            gap: 2.5rem;
+            margin-bottom: 2.5rem;
+        }
+        .hero-stat {
+            text-align: left;
+        }
+        .hero-stat .number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: var(--gold);
+            line-height: 1;
+        }
+        .hero-stat .label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+        .btn-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        .btn {
+            padding: 0.85rem 2rem;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            letter-spacing: 0.03em;
+            cursor: pointer;
+            transition: all var(--transition);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: none;
+        }
+        .btn-primary {
+            background: var(--engineering-orange);
+            color: #fff;
+        }
+        .btn-primary:hover {
+            background: #e06810;
+            transform: translateY(-3px);
+            box-shadow: 0 20px 40px rgba(244, 121, 32, 0.3);
+        }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--text-secondary);
+            color: var(--text-primary);
+        }
+        .btn-outline:hover {
+            border-color: var(--engineering-orange);
+            color: var(--engineering-orange);
+            transform: translateY(-3px);
+        }
+        .btn-ghost {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            color: var(--text-primary);
+        }
+        .btn-ghost:hover {
+            background: var(--engineering-orange);
+            border-color: var(--engineering-orange);
+            color: #fff;
+        }
+        .hero-image {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .hero-portrait-wrapper {
+            position: relative;
+            width: 380px;
+            height: 480px;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--glass-shadow);
+            border: 2px solid var(--glass-border);
+        }
+        .hero-portrait-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .hero-portrait-wrapper .overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 60%, rgba(10, 22, 40, 0.8));
+        }
+        .floating-card {
+            position: absolute;
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.3rem;
+            box-shadow: var(--glass-shadow);
+            animation: floatCard 8s infinite ease-in-out;
+        }
+        .floating-card.card-1 {
+            top: 10%;
+            right: -40px;
+            animation-delay: 0s;
+        }
+        .floating-card.card-2 {
+            bottom: 15%;
+            left: -50px;
+            animation-delay: -4s;
+        }
+        .floating-card .fc-icon {
+            font-size: 2rem;
+            margin-bottom: 0.3rem;
+        }
+        .floating-card .fc-title {
+            font-weight: 700;
+            font-size: 0.85rem;
+        }
+        .floating-card .fc-sub {
+            font-size: 0.7rem;
+            color: var(--text-muted);
+        }
+        @keyframes floatCard {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-18px);
+            }
+        }
+
+        /* Section common */
+        .section {
+            padding: 6rem 3rem;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+        .section-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--engineering-orange);
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+        }
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        .section-subtitle {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin-bottom: 3rem;
+        }
+
+        /* Bento grid */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .bento-card {
+            background: var(--surface-elevated);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            transition: all var(--transition);
+            position: relative;
+            overflow: hidden;
+            cursor: default;
+        }
+        .bento-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--glass-shadow);
+            border-color: rgba(244, 121, 32, 0.3);
+        }
+        .bento-card .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .bento-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        .bento-card p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            line-height: 1.7;
+        }
+        .bento-card.large {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+        @media (max-width: 768px) {
+            .bento-card.large {
+                grid-column: span 1;
+                grid-row: span 1;
+            }
+        }
+
+        /* Counter */
+        .counters-row {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 3rem 0;
+        }
+        .counter-item {
+            text-align: center;
+            flex: 1;
+            min-width: 150px;
+        }
+        .counter-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--gold);
+            line-height: 1;
+        }
+        .counter-label {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        .service-card {
+            background: var(--surface-elevated);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            transition: all var(--transition);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--engineering-orange);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.5s;
+        }
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--glass-shadow);
+        }
+        .service-card .svc-icon {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+        .service-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            margin-bottom: 0.6rem;
+        }
+        .service-card p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* Projects filter */
+        .filter-bar {
+            display: flex;
+            gap: 0.7rem;
+            flex-wrap: wrap;
+            margin-bottom: 2.5rem;
+            justify-content: center;
+        }
+        .filter-btn {
+            padding: 0.6rem 1.4rem;
+            border-radius: 25px;
+            border: 1px solid var(--glass-border);
+            background: var(--glass-bg);
+            color: var(--text-secondary);
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 500;
+            transition: all var(--transition);
+            white-space: nowrap;
+        }
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--engineering-orange);
+            border-color: var(--engineering-orange);
+            color: #fff;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 1.5rem;
+        }
+        .project-card {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            cursor: pointer;
+            aspect-ratio: 4/3;
+            background: var(--surface-elevated);
+            border: 1px solid var(--glass-border);
+            transition: all var(--transition);
+        }
+        .project-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: var(--glass-shadow);
+            border-color: rgba(244, 121, 32, 0.4);
+        }
+        .project-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s;
+        }
+        .project-card:hover img {
+            transform: scale(1.1);
+        }
+        .project-card .project-info {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 1.5rem;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+            color: #fff;
+        }
+        .project-card .project-category {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--engineering-orange);
+            font-weight: 600;
+        }
+        .project-card .project-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin: 0.3rem 0;
+        }
+        .project-card .project-meta {
+            font-size: 0.8rem;
+            opacity: 0.8;
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding-left: 3rem;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 15px;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: var(--glass-border);
+            border-radius: 2px;
+        }
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2.5rem;
+            padding-left: 2rem;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -3rem;
+            top: 8px;
+            width: 14px;
+            height: 14px;
+            background: var(--engineering-orange);
+            border-radius: 50%;
+            border: 3px solid var(--deep-navy);
+            z-index: 2;
+        }
+        .timeline-item .tl-date {
+            font-size: 0.8rem;
+            color: var(--engineering-orange);
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            margin-bottom: 0.3rem;
+        }
+        .timeline-item h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+        .timeline-item p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* Skills */
+        .skills-category {
+            margin-bottom: 2.5rem;
+        }
+        .skills-category h4 {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--steel-blue);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.7rem;
+        }
+        .skill-tag {
+            background: var(--surface-elevated);
+            border: 1px solid var(--glass-border);
+            padding: 0.6rem 1.2rem;
+            border-radius: 25px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            transition: all var(--transition);
+            cursor: default;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .skill-tag:hover {
+            border-color: var(--engineering-orange);
+            color: var(--engineering-orange);
+            transform: translateY(-2px);
+        }
+        .skill-progress {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--engineering-orange);
+        }
+
+        /* Gallery Grid */
+        .gallery-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+        .gallery-grid,
+        .gallery-group,
+        .gallery-item {
+            opacity: 1 !important;
+            transform: none !important;
+        }
+
+        .gallery-group {
+            background: linear-gradient(145deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            box-shadow: var(--glass-shadow);
+        }
+        .gallery-group-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.9rem;
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .gallery-group-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: 0.02em;
+        }
+        .gallery-group-badge {
+            background: rgba(244, 121, 32, 0.14);
+            color: var(--engineering-orange);
+            padding: 0.45rem 0.8rem;
+            border-radius: 999px;
+            border: 1px solid rgba(244, 121, 32, 0.25);
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            white-space: nowrap;
+        }
+        .gallery-group-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        .gallery-item {
+            position: relative;
+            aspect-ratio: 4/3;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            cursor: pointer;
+            background: var(--surface-elevated);
+            border: 1px solid var(--glass-border);
+            transition: all var(--transition);
+        }
+        .gallery-item:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--glass-shadow);
+            border-color: var(--engineering-orange);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+        .gallery-item .video-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0,0,0,0.3);
+            opacity: 0.8;
+            transition: opacity 0.3s;
+        }
+        .gallery-item:hover .video-overlay {
+            opacity: 0.95;
+        }
+        .gallery-item .video-overlay .play-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--engineering-orange);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: #fff;
+        }
+
+        /* Contact */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 2rem;
+            align-items: start;
+        }
+        .contact-form {
+            background: linear-gradient(145deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            box-shadow: var(--glass-shadow);
+        }
+        .contact-form input,
+        .contact-form select,
+        .contact-form textarea {
+            width: 100%;
+            padding: 0.95rem 1rem;
+            margin-bottom: 1rem;
+            background: var(--surface-elevated);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            color: var(--text-primary);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            transition: all var(--transition);
+            resize: vertical;
+        }
+        .contact-form select {
+            appearance: none;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            background-image: linear-gradient(45deg, transparent 50%, var(--engineering-orange) 50%), linear-gradient(135deg, var(--engineering-orange) 50%, transparent 50%);
+            background-position: calc(100% - 20px) calc(1em + 2px), calc(100% - 15px) calc(1em + 2px);
+            background-size: 5px 5px, 5px 5px;
+            background-repeat: no-repeat;
+            padding-right: 2.5rem;
+        }
+        .contact-form input::placeholder,
+        .contact-form textarea::placeholder {
+            color: var(--text-muted);
+        }
+        .contact-form input:focus,
+        .contact-form select:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--engineering-orange);
+            box-shadow: 0 0 0 3px rgba(244, 121, 32, 0.12);
+            background: rgba(255,255,255,0.06);
+        }
+        .contact-form textarea {
+            min-height: 150px;
+        }
+        .contact-form .btn {
+            margin-top: 0.5rem;
+        }
+        .contact-form select option {
+            background: var(--surface);
+            color: var(--text-primary);
+        }
+        .contact-details {
+            background: linear-gradient(145deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            box-shadow: var(--glass-shadow);
+        }
+        .contact-info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.25rem;
+            padding: 0.9rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+        .contact-info-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        .contact-info-item .ci-icon {
+            font-size: 1.3rem;
+            width: 42px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: rgba(244, 121, 32, 0.12);
+            color: var(--engineering-orange);
+            flex-shrink: 0;
+        }
+        .contact-info-item .ci-label {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 0.2rem;
+        }
+        .contact-info-item .ci-value {
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--charcoal);
+            border-top: 1px solid var(--glass-border);
+            padding: 4rem 3rem 2rem;
+            text-align: center;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            max-width: 1300px;
+            margin: 0 auto 2rem;
+            text-align: left;
+        }
+        .footer h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+        .footer a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.85rem;
+            display: block;
+            margin-bottom: 0.5rem;
+            transition: color 0.3s;
+        }
+        .footer a:hover {
+            color: var(--engineering-orange);
+        }
+        .footer-bottom {
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            max-width: 1300px;
+            margin: 0 auto;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--glass-border);
+        }
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+        .social-links a {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            transition: all var(--transition);
+        }
+        .social-links a:hover {
+            background: var(--engineering-orange);
+            border-color: var(--engineering-orange);
+            color: #fff;
+        }
+
+        /* Modal */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 2000;
+            background: rgba(0, 0, 0, 0.85);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s;
+        }
+        .modal-overlay.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+        .modal-content {
+            background: var(--surface-elevated);
+            border-radius: var(--radius-lg);
+            padding: 3rem;
+            max-width: 700px;
+            width: 90%;
+            max-height: 85vh;
+            overflow-y: auto;
+            position: relative;
+            border: 1px solid var(--glass-border);
+        }
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: none;
+            color: var(--text-primary);
+            font-size: 1.5rem;
+            cursor: pointer;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all var(--transition);
+        }
+        .modal-close:hover {
+            background: rgba(244, 121, 32, 0.2);
+        }
+        .modal-content img {
+            width: 100%;
+            border-radius: var(--radius-md);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Search bar */
+        .search-bar {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+            max-width: 500px;
+        }
+        .search-bar input {
+            flex: 1;
+            padding: 0.8rem 1.2rem;
+            border-radius: 25px;
+            border: 1px solid var(--glass-border);
+            background: var(--surface-elevated);
+            color: var(--text-primary);
+            font-size: 0.9rem;
+        }
+        .search-bar input:focus {
+            outline: none;
+            border-color: var(--engineering-orange);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .hero-text h1 {
+                font-size: 3rem;
+            }
+            .hero-stats {
+                justify-content: center;
+            }
+            .btn-group {
+                justify-content: center;
+            }
+            .hero-image {
+                order: -1;
+            }
+            .hero-portrait-wrapper {
+                width: 250px;
+                height: 320px;
+            }
+            .floating-card.card-1 {
+                right: -10px;
+                top: 5%;
+            }
+            .floating-card.card-2 {
+                left: -10px;
+                bottom: 10%;
+            }
+            .section {
+                padding: 4rem 1.5rem;
+            }
+            .section-title {
+                font-size: 2.2rem;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+            .mobile-menu-btn {
+                display: block;
+            }
+            .nav-links.open {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--charcoal);
+                padding: 2rem;
+                border-bottom: 1px solid var(--glass-border);
+            }
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+            .bento-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        @media (max-width: 480px) {
+            .hero-text h1 {
+                font-size: 2.2rem;
+            }
+            .hero-stats {
+                gap: 1.5rem;
+            }
+            .hero-stat .number {
+                font-size: 2rem;
+            }
+            .navbar {
+                padding: 1rem;
+            }
+            .section {
+                padding: 3rem 1rem;
+            }
+            .section-title {
+                font-size: 1.8rem;
+            }
+            .filter-bar {
+                gap: 0.4rem;
+            }
+            .filter-btn {
+                padding: 0.5rem 1rem;
+                font-size: 0.75rem;
+            }
+            .counters-row {
+                gap: 1rem;
+            }
+            .counter-number {
+                font-size: 2.2rem;
+            }
+        }
+
+        /* Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .fade-in {
+            animation: fadeIn 1s forwards;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .stagger-1 {
+            animation-delay: 0.1s;
+        }
+        .stagger-2 {
+            animation-delay: 0.25s;
+        }
+        .stagger-3 {
+            animation-delay: 0.4s;
+        }
+        .stagger-4 {
+            animation-delay: 0.55s;
+        }
+        .stagger-5 {
+            animation-delay: 0.7s;
+        }
+
+        /* Pulse for CTA */
+        @keyframes pulse {
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 rgba(244, 121, 32, 0.5);
+            }
+            50% {
+                box-shadow: 0 0 0 20px rgba(244, 121, 32, 0);
+            }
+        }
+        .pulse {
+            animation: pulse 2.5s infinite;
+        }
+
+        /* PDF download link */
+        .pdf-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--engineering-orange);
+            font-weight: 600;
+            text-decoration: none;
+            border: 1px dashed var(--engineering-orange);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            transition: all var(--transition);
+            cursor: pointer;
+        }
+        .pdf-link:hover {
+            background: rgba(244, 121, 32, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="smooth-scroll" id="smoothScroll">
+
+        <!-- Navbar -->
+        <nav class="navbar" id="navbar">
+            <a href="#" class="nav-logo">CH<span class="logo-dot"></span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#publications">Insights</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div style="display:flex;align-items:center;gap:1rem;">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌓</button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">☰</button>
+            </div>
+        </nav>
+
+        <!-- Hero -->
+        <section class="hero" id="hero">
+            <div class="hero-bg">
+                <div class="orb orb-1"></div>
+                <div class="orb orb-2"></div>
+                <div class="orb orb-3"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h4 class="fade-in">Civil, Architectural & Research Engineer</h4>
+                    <h1 class="fade-in stagger-1">Chidera <span class="highlight">Eneh</span></h1>
+                    <h2 class="fade-in stagger-2">Building the Future, One Structure at a Time</h2>
+                    <p class="tagline fade-in stagger-3">Delivering engineering excellence through innovative structural design, architectural creativity, and expert project consultancy across Africa for over 2 years.</p>
+                    <div class="hero-stats fade-in stagger-3">
+                        <div class="hero-stat"><div class="number" id="counterProjects">0</div><div class="label">Projects</div></div>
+                        <div class="hero-stat"><div class="number" id="counterYears">0</div><div class="label">Years Exp.</div></div>
+                        <div class="hero-stat"><div class="number" id="counterClients">0</div><div class="label">Clients</div></div>
+                        <div class="hero-stat"><div class="number" id="counterDrawings">0</div><div class="label">Drawings</div></div>
+                    </div>
+                    <div class="btn-group fade-in stagger-4">
+                        <a href="#projects" class="btn btn-primary pulse">View Projects</a>
+                        <a href="assets/pdf/main C.V.pdf" class="btn btn-outline" download>Download CV</a>
+                        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-image fade-in stagger-2">
+                    <div class="hero-portrait-wrapper">
+                        <img src="hero image.jpg" alt="Chidera Eneh - Structural Engineer" loading="eager">
+                        <div class="overlay"></div>
+                    </div>
+                    <div class="floating-card card-1">
+                        <div class="fc-icon">📐</div>
+                        <div class="fc-title">Profound Civil Engineer & Researcher</div>
+                        <div class="fc-sub">Unmatched leadership </div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="fc-icon">🏗️</div>
+                        <div class="fc-title">Structural Design Specialist</div>
+                        <div class="fc-sub">Prota Structure, AutoCAD & ArchiCAD</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="section" id="about">
+            <span class="section-label reveal">About Me</span>
+            <h2 class="section-title reveal">Engineering with Precision, Designing with Vision</h2>
+            <p class="section-subtitle reveal">A seasoned structural engineer and architectural designer committed to delivering robust, innovative, and sustainable engineering solutions for high-value construction projects.</p>
+            <div class="bento-grid">
+                <div class="bento-card large reveal">
+                    <span class="card-icon">📋</span>
+                    <h3>Professional Biography</h3>
+                    <p>Civil engineer and a first class honor graduate with 4 years’ experience in structural design and project management. An expert in structural engineering software, CAD, drafting software and a basic knowledge in python programming. A proven track record of reducing design time by 80% though the used of software automation, delivering construction project drawings ahead of schedule strong leadership, communication and problem solving skill demonstrated through coordinating milt- disciplinary contractors( MEP, electrical and concrete contactors). Excellent at bridging communication between design engineers and on site contractors. Business developer and sale professional in sales and leasing of marble and scaffolding respectively. Expertise in negotiating deals and quick delivery of perineum granite and marble finishes. Gives advice to customers in their selection of granite which fit their taste and used of work</p>
+                </div>
+                <div class="bento-card reveal">
+                    <span class="card-icon">🎯</span>
+                    <h3>Design Philosophy</h3>
+                    <p>Every structure tells a story. 
+                        I believe in designing buildings that harmonize structural integrity with 
+                        architectural beauty functional spaces that inspire and endure for generations.</p>
+                </div>
+                <div class="bento-card reveal">
+                    <span class="card-icon">⚙️</span>
+                    <h3>Engineering Philosophy</h3>
+                    <p>Safety is non-negotiable. I apply rigorous analysis, proven methodologies,
+                         and innovative materials to ensure every design matches industry standards and client expectations.</p>
+                </div>
+                <div class="bento-card reveal">
+                    <span class="card-icon">🏆</span>
+                    <h3>Career Highlights</h3>
+                    <p>Led structural design for 3 story residiental buiding in Kogi, managed a $8M infrastructure project in Enugu, and delivered 41+ residential designs across Nigeria.</p>
+                </div>
+            </div>
+            <div class="counters-row reveal">
+                <div class="counter-item"><div class="counter-number" data-target="8">8+</div><div class="counter-label">Projects Completed</div></div>
+                <div class="counter-item"><div class="counter-number" data-target="2">2+</div><div class="counter-label">Years Experience</div></div>
+                <div class="counter-item"><div class="counter-number" data-target="10">10+</div><div class="counter-label">Clients Served</div></div>
+                <div class="counter-item"><div class="counter-number" data-target="21">21+</div><div class="counter-label">Drawings Produced</div></div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="section" id="services">
+            <span class="section-label reveal">Services</span>
+            <h2 class="section-title reveal">Comprehensive Engineering Services</h2>
+            <p class="section-subtitle reveal">From structural analysis to project management, I offer end-to-end engineering consultancy tailored to your project needs.</p>
+            <div class="services-grid" id="servicesGrid"></div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section" id="projects">
+            <span class="section-label reveal">Featured Projects</span>
+            <h2 class="section-title reveal">Selected Engineering Works.<h3>Drawing are availabile on request</h3></h2>
+            <p class="section-subtitle reveal">A curated showcase of structural engineering, architectural design, and construction projects delivered across Africa.</p>
+            <div class="filter-bar reveal" id="filterBar"></div>
+            <div class="search-bar reveal">
+                <input type="text" id="projectSearch" placeholder="Search projects by name, client, or location...">
+            </div>
+            <div class="projects-grid" id="projectsGrid"></div>
+        </section>
+
+        <!-- Project Detail Modal -->
+        <div class="modal-overlay" id="projectModal">
+            <div class="modal-content" id="projectModalContent"></div>
+        </div>
+
+        <!-- Gallery Section -->
+        <section class="section" id="gallery">
+            <span class="section-label reveal">Gallery</span>
+            <h2 class="section-title reveal">Project Gallery</h2>
+            <p class="section-subtitle reveal">A visual collection of project images and videos showcasing the engineering work.</p>
+            <div class="gallery-grid" id="galleryGrid"></div>
+        </section>
+
+        <!-- Gallery Media Modal -->
+        <div class="modal-overlay" id="galleryModal">
+            <div class="modal-content" id="galleryModalContent"></div>
+        </div>
+
+        <!-- Experience Timeline -->
+        <section class="section" id="experience">
+            <span class="section-label reveal">Career Timeline</span>
+            <h2 class="section-title reveal">Professional Experience</h2>
+            <p class="section-subtitle reveal">A journey through key milestones, employment, and certifications that define my engineering career.</p>
+            <div class="timeline reveal" id="timelineContainer"></div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section" id="skills">
+            <span class="section-label reveal">Competencies</span>
+            <h2 class="section-title reveal">Technical Skills & Expertise</h2>
+            <p class="section-subtitle reveal">Core engineering, architectural, and software proficiencies honed over 15+ years of practice.</p>
+            <div id="skillsContainer"></div>
+        </section>
+
+        <!-- Publications -->
+        <section class="section" id="publications">
+            <span class="section-label reveal">Insights</span>
+            <h2 class="section-title reveal">Technical Publications & Insights<h3>Article are available on reques</h3></h2>
+            <p class="section-subtitle reveal">Engineering articles, research papers, and design guides sharing knowledge with the professional community.</p>
+            <div class="bento-grid" id="publicationsGrid"></div>
+        </section>
+
+        <!-- Resume -->
+        <section class="section" id="resume" style="text-align:center;">
+            <span class="section-label reveal">Resume</span>
+            <h2 class="section-title reveal">Download My CV</h2>
+            <p class="section-subtitle reveal" style="margin:0 auto 2rem;">Get a detailed overview of my professional experience, qualifications, and project portfolio.</p>
+            <a href="assets/pdf/main C.V.pdf" class="btn btn-primary pulse" id="downloadResumeBtn" download style="font-size:1rem;padding:1rem 2.5rem;">📄 Download Resume (PDF)</a>
+        </section>
+
+        <!-- Contact -->
+        <section class="section" id="contact">
+            <span class="section-label reveal">Get In Touch</span>
+            <h2 class="section-title reveal">Let's Discuss Your Project</h2>
+            <p class="section-subtitle reveal">Whether you need structural design, architectural consultation, or project management — I'm ready to help bring your vision to life.</p>
+            <div class="contact-grid">
+                <form class="contact-form reveal" id="contactForm" action="https://formsubmit.co/enehchidera57@gmail.com" method="POST">
+                    <input type="text" name="name" placeholder="Your Full Name *" required id="formName">
+                    <input type="email" name="email" placeholder="Email Address *" required id="formEmail">
+                    <input type="tel" name="phone" placeholder="Phone Number" id="formPhone">
+                    <input type="text" name="company" placeholder="Company / Organization" id="formCompany">
+                    <select name="projectType" id="formProjectType">
+                        <option value="">Select Project Type</option>
+                        <option>Structural Design</option>
+                        <option>Road Design</option>
+                        <option>Architectural Design</option>
+                        <option>Building Construction</option>
+                        <option>Site Supervision</option>
+                        <option>Project Management</option>
+                        <option>Consultation</option>
+                        <option>Other</option>
+                    </select>
+                    <textarea name="message" placeholder="Describe your project... *" required id="formMessage"></textarea>
+                    <input type="hidden" name="_subject" value="New message from your portfolio website">
+                    <input type="hidden" name="_captcha" value="false">
+                    <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Message ✉️</button>
+                </form>
+                <div class="reveal contact-details">
+                    <div class="contact-info-item"><div class="ci-icon">📍</div><div><div class="ci-label">Office</div><div class="ci-value">Enugu, Nigeria</div></div></div>
+                    <div class="contact-info-item"><div class="ci-icon">📧</div><div><div class="ci-label">Email</div><div class="ci-value">enehchidera57@gmail.com</div></div></div>
+                    <div class="contact-info-item"><div class="ci-icon">📞</div><div><div class="ci-label">Phone</div><div class="ci-value">+234 813 098 3206</div></div></div>
+                    <div class="contact-info-item"><div class="ci-icon">🌐</div><div><div class="ci-label">LinkedIn</div><div class="ci-value">NSE • COREN</div></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-grid">
+                <div>
+                    <h4>Chidera Eneh</h4>
+                    <p style="color:var(--text-secondary);font-size:0.85rem;">Structural Engineer & Architectural Designer. Building excellence across Africa.</p>
+                    <div class="social-links">
+                        <a href="https://t.me/yourtelegramhandle" target="_blank" rel="noopener noreferrer" title="Telegram" aria-label="Telegram">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M11.944 0a12 12 0 1 0 12 12A12 12 0 0 0 11.944 0Zm5.5 7.2-1.8 8.6c-.13.6-.5.8-1 .5l-2.8-2.1-1.3 1.3c-.15.15-.28.28-.57.28l.2-2.9 5.2-4.7c.22-.2-.05-.3-.35-.12l-6.4 4.1-2.8-.9c-.6-.18-.6-.6.13-.9l10.8-4.2c.5-.2.95.12.78.86Z"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5A1.56 1.56 0 1 0 6.94 5.38a1.56 1.56 0 0 0 0 3.12ZM5.5 9.5h2.88V18H5.5Zm4.9 0h2.76v1.16h.04c.38-.72 1.32-1.48 2.72-1.48 2.9 0 3.44 1.9 3.44 4.38V18h-2.88v-7.4c0-1.77-.03-4.04-2.46-4.04-2.46 0-2.84 1.93-2.84 3.92V18H10.4Z"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/hendra.son.94" target="_blank" rel="noopener noreferrer" title="Facebook" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3h-3.1V3.9c0-.9.2-1.5 1.5-1.5H17V.1c-.3-.1-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 4v2.2H8.5v3h2.4v8h2.6Z"/></svg>
+                        </a>
+                        <a href="https://wa.me/2348130983206" target="_blank" rel="noopener noreferrer" title="WhatsApp" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.6 6.2A8.4 8.4 0 0 0 5.4 16.2L4.2 20l3.9-1.1a8.4 8.4 0 0 0 4 1.1h.1a8.4 8.4 0 0 0 5.4-14.8ZM12 19.2h-.1a7 7 0 0 1-3.6-1l-.2-.1-2.3.6.6-2.2-.1-.2a7 7 0 1 1 5.7 2.9Zm3.8-5.2c-.2-.1-1.2-.6-1.4-.7-.2-.1-.3-.1-.5.1-.1.2-.6.7-.7.9-.1.1-.2.2-.4.1-.2-.1-.9-.3-1.7-1.1a6.3 6.3 0 0 1-1.2-1.5c-.1-.2 0-.3.1-.4l.2-.2c.1-.1.1-.2.2-.3.1-.1.1-.2 0-.3l-.3-.7c-.1-.2-.4-.6-.7-.7-.2-.1-.3-.1-.5-.1h-.4c-.2 0-.4 0-.6.2-.2.2-.8.8-.8 2s.8 2.3 1 2.4c.1.1 1.6 2.5 3.8 3.4.5.2.9.3 1.2.4.5.2 1 .2 1.3.1.4-.1 1.2-.5 1.4-1 .2-.5.2-.9.1-1-.1-.2-.2-.2-.4-.3Z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <a href="#services">Structural Design</a>
+                    <a href="#services">Architectural Design</a>
+                    <a href="#services">Project Management</a>
+                    <a href="#services">BIM Consulting</a>
+                </div>
+                <div>
+                    <h4>Associations</h4>
+                    <p style="color:var(--text-secondary);font-size:0.8rem;">NSE – Nigerian Society of Engineers</p>
+                    <p style="color:var(--text-secondary);font-size:0.8rem;">COREN – Council for Regulation of Engineering</p>
+                    <p style="color:var(--text-secondary);font-size:0.8rem;">NIA – Nigerian Institute of Architects</p>
+                    <p style="color:var(--text-secondary);font-size:0.8rem;">NIQS – Nigerian Institute of Quantity Surveyors</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Eneh Chidera Henry. All rights reserved. | Engineering Portfolio</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // ─────────────────────────────────────
+        // DATA LAYER
+        // ─────────────────────────────────────
+        const siteConfig = {
+            name: "Ezekiel Omoniyi",
+            title: "Structural & Architectural Engineer",
+            tagline: "Building the Future, One Structure at a Time",
+            email: "ezekiel@omoniyiengineering.com",
+            phone: "+234 800 000 0000",
+            location: "Lagos, Nigeria",
+            associations: ["NSE", "COREN", "NIA", "NIQS"],
+            social: { linkedin: "#", twitter: "#", instagram: "#", youtube: "#" }
+        };
+
+        const servicesData = [
+            { icon: "🏗️", title: "Structural Design",
+                desc: "Comprehensive structural analysis and design for reinforced concrete, steel, and composite structures using advanced engineering software." },
+            { icon: "🏛️", title: "Architectural Design",
+                desc: "Creative architectural planning and design services from conceptual sketches to detailed construction drawings and 3D visualizations." },
+            { icon: "🔨", title: "Building Construction",
+                desc: "End-to-end construction management ensuring quality workmanship, adherence to timelines, and strict budget control." },
+            { icon: "👷", title: "Site Supervision",
+                desc: "On-site engineering supervision to guarantee compliance with design specifications, safety standards, and building codes." },
+            { icon: "📊", title: "Quantity Estimation",
+                desc: "Accurate material take-offs, cost estimation, and bill of quantities preparation for construction projects of all scales." },
+            { icon: "📋", title: "Project Management",
+                desc: "Full project lifecycle management using PMBOK principles — from initiation and planning to execution and closeout." },
+            { icon: "✏️", title: "CAD Drafting",
+                desc: "Precision 2D and 3D CAD drafting services producing detailed construction documentation and as-built drawings." },
+            { icon: "🏢", title: "BIM Consulting",
+                desc: "Building Information Modeling services including Revit modeling, clash detection, and digital twin creation." },
+            { icon: "💡", title: "Construction Consultancy",
+                desc: "Expert advisory services for construction planning, value engineering, dispute resolution, and technical due diligence." }
+        ];
+
+        const projectsData = [
+            { id: 1, title: "Holy Guacamole", category: "Architural Drawing", client: "Jerry Okoro",
+                location: "Momobasa, Kenya", year: "2026",
+                coverImage: "cafex 1.png",
+                galleryImages: [
+                    "cafex 3.png",
+                    "cafex 2.png",
+                  
+                   ],
+                videos: [], description: "An ultral modern cafeteria with galss faciad and curved shaell",
+                scope: "Full architectural drawing and rendering ",
+                softwareUsed: ["ArchiCAD", "Atlantis Studio", "Rayon"],
+                pdfDrawings: ["assets/pdf/completed Cafex.pdf"], 
+                },
+            { id: 2, title: "Residential Develoment of 5 Bedroom Duplex", category: "Architural Drawing", client: "Dr. Joseph Idem",
+                location: "Abuja, Nigeria", year: "2026",
+                coverImage: "5 Bedroom 1.jpg",
+                galleryImages: [
+                    "5 Bedroom 2.jpg",
+                    "5 Bedroom 4.jpeg",
+                ],
+                videos: [], description: "A master-planned residential estate with 50 luxury homes featuring contemporary African architecture.",
+                scope: "Architectural design, space planning, and 3D rendering.",
+                softwareUsed: ["Rayon", "Lumion",  "ArchiCAD"],
+                pdfDrawings: ["assets/pdf/5 bed duplex.pdf"] },
+
+            { id: 3, title: "7 Bedroom Duplex", category: "Architural Drawing", client: "Pinnacle Health",
+                location: "Enugu, Nigeria", year: "2025",
+                coverImage:"7 bedroom 1.png",
+                galleryImages: [
+                    "7 bedroom 2.jpg",
+                    "7 bedroom 3.jpg",
+                    
+                ],
+                videos: [], description: "One surspened floor with spiral stair-case.",
+                scope: "Architural Design & Rendering.",
+                softwareUsed: ["Rayon", "Lumion",  "ArchiCAD"],
+                pdfDrawings: ["assets/pdf/7 bedromm duplex complete architectural drawing.pdf"] },
+
+            { id: 4, title: "Three Story Residential Building", category: "Surpervision", client: "Ani Micheal",
+                location: "Enugu, Nigeria", year: "2023",
+                coverImage: "setting out 3.jpg",
+                galleryImages: [
+                    "setting out 1.jpg",
+                    "setting out 2.jpg",
+                   
+                ],
+                videos: [], description: "Three story-building civil works supervision.",
+                scope: "Setting out of building, Foundation works, Csting od DPC, Slab deck casting, Roof-work, Surface Rendering .",
+                softwareUsed: ["Planswift"],
+                pdfDrawings: ["interior-drawings-luxe.pdf"] },
+
+            { id: 5, title: "Biological Science Unizik", category: "Surpervision", client: "Unizik",
+                location: "Awka, Nigeria", year: "2025",
+                coverImage: "supervision 6.jpg",
+                galleryImages: [
+                    "supervision 1.jpg",
+                    "supervision 5.jpg",
+                ],
+                videos: [], description: "Wall Rendering, Painting, Plumbing, Floor Tiling, Window & Door installation, Water Distribution",
+                scope: "Complete construction management and quality assurance.",
+                softwareUsed: ["Planwsift"],
+                pdfDrawings: ["construction-drawings-marina.pdf"] },
+
+            { id: 6, title: "Youth Digtal Center", category: "Architural Drawing", client: "Uba Chris Civil Engineering Service and General Contractor",
+                location: "Eke-Ata LGA Anambra", year: "2026",
+                coverImage: "youth center 1.png",
+                galleryImages: [
+                    "youth center 2.png",
+                    "youth center 4.png",
+                ],
+                videos: [], description: "Structural renovation and adaptive reuse of a colonial-era building into a boutique hotel.",
+                scope: "Architureal Drawing, Rendering, Material Selection .",
+                softwareUsed: ["ArchiCAD", "Atlantis", "Rayon"],
+                pdfDrawings: ["assets/pdf/Youth Digital Center.pdf"] },
+
+                { id: 7, title: "Tee Long Hotel", category: "Structural Design", client: "Uyo Amos",
+                location: "Delta, Nigeria", year: "2026",
+                coverImage: "hotel.png",
+                galleryImages: [
+                    "truckers 2.png",
+                    "Trucker's loudge.png"],
+                videos: [], description: "Structural drawing of two suspendened floor use for hotel.",
+                scope: "Structural assessment, reinforcement design, and Sturctural Detailing.",
+                softwareUsed: ["Prota Structure", "AutoCAD"],
+                pdfDrawings: ["assets/pdf/structural drawing hotel building.pdf"] },
+
+                { id: 8, title: "4 Bed-Room Bunghlow", category: "Architural Drawing", client: "Hurtman Resident",
+                location: "Imo, Nigeria", year: "2026",
+                coverImage: "bunghlow4.webp",
+                galleryImages: [
+                    "bunghlow3.jpg",
+                    "bunghlow2.jpg",
+                    ],
+                videos: [], description: "Architureal Drawing, Rendering, Material Selection .",
+                scope: "Structural assessment, reinforcement design, and renovation supervision.",
+                softwareUsed: ["ArchiCAD", "Atlantis", "Rayon"],
+                pdfDrawings: ["assets/pdf/bunghlow 1.pdf"] },
+
+                { id: 9, title: "Era of Life Hospital", category: "Architural Drawing", client: "Pinnacle Health Care",
+                location: "Enugu, Nigeria", year: "2025",
+                coverImage: "a1.png",
+                galleryImages: [
+                    "a1.png",
+                    ],
+                videos: [], description: "Architural Drawing of an ultra modern hospital with interior works.",
+                scope: "Architural Drawing, builders working drawing, Interior works, and photo rendering.",
+                softwareUsed: ["ArchiCAD", "Atlantis", "Rayon"],
+                pdfDrawings: ["assets/pdf/Hospital drawing.pdf"] }
+        ];
+
+        const experienceData = [
+           
+            { date: "2026", title: "Graduate Engineer",
+                desc: "Consolidated Contractors — Site supervision and structural design, inspections for steel amd conceret structure." },
+            { date: "2025", title: "Graduate Trainee at Betchel Nigeria Limited",
+                desc: "Was a graduate trainee in Betchel Nigeria Limited and served a an assistant project engineer" },
+            ,
+            { date: "2024", title: "B.Eng Civil Engineering",
+                desc: "Graduated with First Class Honours from Nnamdi Azikiwe University Awka." },
+                {date: "2023", title: "Industrial Trainee at Vanus Engineering",
+                    desc: "Involved in taking records of site material, aid the site engineer in supervision of labourers and contactors, learnt to set-out a building"
+                }
+        ];
+
+        const skillsData = {
+            "Engineering": ["Structural Analysis", "Reinforced Concrete Design", "Steel Design", "Foundation Design",
+                "Seismic Analysis", "Load Calculations"
+            ],
+            "Architectural": ["Space Planning", "Building Design", "3D Rendering", "Facade Design", "Site Planning",
+                "Sustainable Design"
+            ],
+            "Software": ["AutoCAD", "Revit", "ETABS", "SAFE", "SAP2000", "Civil 3D", "Lumion", "SketchUp", "Twinmotion",
+                "ArchiCAD"
+            ]
+        };
+
+        const publicationsData = [
+            {
+                title: "LIME TREATMENT OF DIESEL CONTAMINATED TROPICAL LATERITES FOR GEOTECHNICAL APPLICATIONS.",
+                type: "Research Paper",
+                year: "2024",
+                summary: "Effect ",
+                pdf: "assets/pdf/Journal.pdf"
+            },
+            {
+                title: "SURFACE FINISHES ",
+                type: "Research Paper",
+                year: "2023",
+                summary: "A COMPREHENSIVE GUIDE TO SURFACE MATERIALS, METHODS AND LONG TERM PERFORMANCE ",
+                pdf: "assets/pdf/Surface finishes.pdf"
+            },
+            {
+                title: "LIME TREATMENT OF DIESEL CONTAMINATED TROPICAL LATERITES FOR GEOTECHNICAL APPLICATIONS.",
+                type: "Research Paper",
+                year: "2024",
+                summary: "Effect ",
+                pdf: "assets/pdf/Journal.pdf"
+            },
+            {
+                title: "Sustainable Materials in Nigerian Construction",
+                type: "Article",
+                year: "2024",
+                summary: "Exploring locally-sourced...",
+                pdf: "assets/publications/sustainable-materials-nigeria.pdf"
+            },
+            {
+                title: "BIM Implementation Strategies for African Construction Firms",
+                type: "Insight",
+                year: "2025",
+                summary: "A roadmap...",
+                pdf: "assets/publications/bim-implementation-africa.pdf"
+            }
+        ];
+
+        // ─────────────────────────────────────
+        // DOM RENDERING
+        // ─────────────────────────────────────
+        document.addEventListener('DOMContentLoaded', () => {
+            renderServices();
+            renderProjects();
+            renderFilterBar();
+            renderExperience();
+            renderSkills();
+            renderPublications();
+            renderGallery();
+            setupCounters();
+            setupScrollReveal();
+            setupNavbar();
+            setupThemeToggle();
+            setupMobileMenu();
+            setupContactForm();
+            setupProjectModal();
+            setupSearch();
+            setupGalleryModal();
+        });
+
+        function renderServices() {
+            const grid = document.getElementById('servicesGrid');
+            grid.innerHTML = servicesData.map(s => `
+            <div class="service-card reveal">
+              <div class="svc-icon">${s.icon}</div>
+              <h3>${s.title}</h3>
+              <p>${s.desc}</p>
+            </div>
+          `).join('');
+        }
+
+        function renderProjects(filter = 'all', search = '') {
+            const grid = document.getElementById('projectsGrid');
+            let filtered = projectsData;
+            if (filter !== 'all') {
+                filtered = filtered.filter(p => p.category === filter);
+            }
+            if (search) {
+                const q = search.toLowerCase();
+                filtered = filtered.filter(p =>
+                    p.title.toLowerCase().includes(q) ||
+                    p.client.toLowerCase().includes(q) ||
+                    p.location.toLowerCase().includes(q) ||
+                    p.category.toLowerCase().includes(q)
+                );
+            }
+            grid.innerHTML = filtered.map(p => `
+            <div class="project-card reveal" data-id="${p.id}" onclick="openProjectDetail(${p.id})">
+              <img src="${p.coverImage}" alt="${p.title}" loading="lazy">
+              <div class="project-info">
+                <span class="project-category">${p.category}</span>
+                <div class="project-title">${p.title}</div>
+                <span class="project-meta">${p.client} • ${p.location} • ${p.year}</span>
+              </div>
+            </div>
+          `).join('');
+            if (filtered.length === 0) {
+                grid.innerHTML =
+                    '<p style="color:var(--text-muted);text-align:center;grid-column:1/-1;padding:3rem;">No projects found matching your criteria.</p>';
+            }
+            setupScrollReveal();
+        }
+
+        function renderFilterBar() {
+            const bar = document.getElementById('filterBar');
+            const categories = ['all', ...new Set(projectsData.map(p => p.category))];
+            bar.innerHTML = categories.map(c => `
+            <button class="filter-btn ${c === 'all' ? 'active' : ''}" data-filter="${c}">${c === 'all' ? 'All Projects' : c}</button>
+          `).join('');
+            bar.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    bar.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    const searchVal = document.getElementById('projectSearch')?.value || '';
+                    renderProjects(btn.dataset.filter, searchVal);
+                });
+            });
+        }
+
+        function setupSearch() {
+            const searchInput = document.getElementById('projectSearch');
+            if (searchInput) {
+                searchInput.addEventListener('input', () => {
+                    const activeFilter = document.querySelector('.filter-btn.active')?.dataset.filter || 'all';
+                    renderProjects(activeFilter, searchInput.value);
+                });
+            }
+        }
+
+        function renderExperience() {
+            const container = document.getElementById('timelineContainer');
+            container.innerHTML = experienceData.map(e => `
+            <div class="timeline-item reveal">
+              <div class="tl-date">${e.date}</div>
+              <h4>${e.title}</h4>
+              <p>${e.desc}</p>
+            </div>
+          `).join('');
+        }
+
+        function renderSkills() {
+            const container = document.getElementById('skillsContainer');
+            container.innerHTML = Object.entries(skillsData).map(([cat, skills]) => `
+            <div class="skills-category reveal">
+              <h4>${cat}</h4>
+              <div class="skill-tags">
+                ${skills.map(s => `<span class="skill-tag"><span class="skill-progress"></span>${s}</span>`).join('')}
+              </div>
+            </div>
+          `).join('');
+        }
+
+        function renderPublications() {
+            const grid = document.getElementById('publicationsGrid');
+            grid.innerHTML = publicationsData.map(p => `
+            <div class="bento-card reveal">
+              <span class="card-icon">📄</span>
+              <span style="font-size:0.7rem;color:var(--engineering-orange);text-transform:uppercase;letter-spacing:0.1em;">${p.type}</span>
+              <h3>${p.title}</h3>
+              <p>${p.summary}</p>
+              <p style="font-size:0.8rem;color:var(--text-muted);margin:0.5rem 0;">${p.year}</p>
+            </div>
+          `).join('');
+        }
+
+        function renderGallery() {
+            const galleryGrid = document.getElementById('galleryGrid');
+            const groupedProjects = [];
+            const flattenedItems = [];
+
+            projectsData.forEach(project => {
+                const projectItems = [];
+                const displayImages = [];
+                const seenImages = new Set();
+
+                [project.coverImage, ...(project.galleryImages || [])].forEach(src => {
+                    if (!src || seenImages.has(src)) return;
+                    seenImages.add(src);
+                    displayImages.push(src);
+                    if (displayImages.length >= 3) return;
+                });
+
+                displayImages.forEach(src => {
+                    const item = { type: 'image', src, project: project.title };
+                    flattenedItems.push(item);
+                    projectItems.push({ ...item, index: flattenedItems.length - 1 });
+                });
+
+                (project.videos || []).forEach(video => {
+                    const item = { type: 'video', src: video.url, project: project.title };
+                    flattenedItems.push(item);
+                    projectItems.push({ ...item, index: flattenedItems.length - 1 });
+                });
+
+                if (projectItems.length > 0) {
+                    groupedProjects.push({
+                        title: project.title,
+                        items: projectItems
+                    });
+                }
+            });
+
+            galleryGrid.innerHTML = groupedProjects.map(group => `
+                <section class="gallery-group">
+                    <div class="gallery-group-header">
+                        <h3 class="gallery-group-title">${group.title}</h3>
+                        <span class="gallery-group-badge">${group.items.length} ${group.items.length === 1 ? 'item' : 'items'}</span>
+                    </div>
+                    <div class="gallery-group-items">
+                        ${group.items.map(item => {
+                            if (item.type === 'image') {
+                                return `
+                                <div class="gallery-item" onclick="openGalleryMedia(${item.index})">
+                                    <img src="${item.src}" alt="${item.project}" loading="lazy">
+                                </div>`;
+                            }
+
+                            return `
+                                <div class="gallery-item" onclick="openGalleryMedia(${item.index})">
+                                    <div class="video-overlay">
+                                        <div class="play-icon">▶</div>
+                                    </div>
+                                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%231a2235'/%3E%3C/svg%3E" alt="Video thumbnail">
+                                </div>`;
+                        }).join('')}
+                    </div>
+                </section>
+            `).join('');
+
+            window.galleryItems = flattenedItems;
+            setupScrollReveal();
+        }
+
+        function openGalleryMedia(index) {
+            const item = window.galleryItems[index];
+            const modal = document.getElementById('galleryModal');
+            const content = document.getElementById('galleryModalContent');
+
+            if (item.type === 'image') {
+                content.innerHTML = `
+                    <button class="modal-close" onclick="closeGalleryModal()">✕</button>
+                    <img src="${item.src}" style="max-width:100%;max-height:70vh;object-fit:contain;display:block;margin:0 auto;">
+                    <p style="text-align:center;margin-top:0.8rem;color:var(--text-secondary);">${item.project}</p>
+                `;
+            } else {
+                content.innerHTML = `
+                    <button class="modal-close" onclick="closeGalleryModal()">✕</button>
+                    <video controls style="max-width:100%;max-height:70vh;display:block;margin:0 auto;" src="${item.src}"></video>
+                    <p style="text-align:center;margin-top:0.8rem;color:var(--text-secondary);">${item.project}</p>
+                `;
+            }
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeGalleryModal() {
+            const modal = document.getElementById('galleryModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function setupGalleryModal() {
+            document.getElementById('galleryModal')?.addEventListener('click', function(e) {
+                if (e.target === this) closeGalleryModal();
+            });
+        }
+
+        function openProjectDetail(id) {
+            const project = projectsData.find(p => p.id === id);
+            if (!project) return;
+            const modal = document.getElementById('projectModal');
+            const content = document.getElementById('projectModalContent');
+
+            let videosHTML = '';
+            if (project.videos && project.videos.length) {
+                videosHTML = project.videos.map(v => {
+                    if (v.type === 'local') {
+                        return `<video controls width="100%" style="border-radius:8px;margin-bottom:1rem;">
+                                    <source src="${v.url}" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>`;
+                    } else if (v.type === 'youtube') {
+                        return `<iframe src="${v.url}" width="100%" height="315" frameborder="0" allowfullscreen style="border-radius:8px;margin-bottom:1rem;"></iframe>`;
+                    } else if (v.type === 'vimeo') {
+                        return `<iframe src="${v.url}" width="100%" height="315" frameborder="0" allowfullscreen style="border-radius:8px;margin-bottom:1rem;"></iframe>`;
+                    }
+                    return '';
+                }).join('');
+            }
+
+            const displayImages = [];
+            const seenImages = new Set();
+            [project.coverImage, ...(project.galleryImages || [])].forEach(src => {
+                if (!src || seenImages.has(src)) return;
+                seenImages.add(src);
+                displayImages.push(src);
+                if (displayImages.length >= 3) return;
+            });
+
+            let galleryHTML = '';
+            if (displayImages.length) {
+                galleryHTML = displayImages.map(gi => 
+                    `<img src="${gi}" style="width:48%;border-radius:8px;margin-bottom:0.5rem;" loading="lazy">`
+                ).join('');
+            }
+
+            content.innerHTML = `
+                <button class="modal-close" onclick="closeProjectModal()">✕</button>
+                <img src="${project.coverImage}" alt="${project.title}" style="width:100%;border-radius:8px;margin-bottom:1rem;">
+                <span style="color:var(--engineering-orange);text-transform:uppercase;letter-spacing:0.1em;font-size:0.75rem;font-weight:600;">${project.category}</span>
+                <h2 style="font-family:'Playfair Display',serif;font-size:2rem;margin:0.5rem 0;">${project.title}</h2>
+                <p><strong>Client:</strong> ${project.client} &nbsp;|&nbsp; <strong>Location:</strong> ${project.location} &nbsp;|&nbsp; <strong>Year:</strong> ${project.year}</p>
+                <p style="margin:1rem 0;color:var(--text-secondary);">${project.description}</p>
+                <h4>Scope of Work</h4>
+                <p style="color:var(--text-secondary);">${project.scope}</p>
+                <h4>Software Used</h4>
+                <div class="skill-tags" style="margin-bottom:1rem;">${project.softwareUsed.map(s => `<span class="skill-tag">${s}</span>`).join('')}</div>
+
+                ${videosHTML ? '<h4 style="margin-top:1.5rem;">Project Videos</h4>' + videosHTML : ''}
+
+                ${galleryHTML ? '<h4 style="margin-top:1.5rem;">Gallery</h4><div style="display:flex;gap:0.5rem;flex-wrap:wrap;">' + galleryHTML + '</div>' : ''}
+            `;
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeProjectModal() {
+            const modal = document.getElementById('projectModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        document.getElementById('projectModal')?.addEventListener('click', function(e) {
+            if (e.target === this) closeProjectModal();
+        });
+
+        function setupCounters() {
+            const heroCounters = {
+                counterProjects: 8,
+                counterYears: 2,
+                counterClients: 10,
+                counterDrawings: 21,
+            };
+            Object.entries(heroCounters).forEach(([id, target]) => {
+                const el = document.getElementById(id);
+                if (!el) return;
+                let current = 0;
+                const increment = target / 60;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) { current = target; clearInterval(timer); }
+                    el.textContent = Math.floor(current) + '+';
+                }, 30);
+            });
+        }
+
+        function setupScrollReveal() {
+            const scrollContainer = document.getElementById('smoothScroll');
+            const reveals = document.querySelectorAll('.reveal:not([data-observed])');
+            if (!reveals.length) return;
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        entry.target.setAttribute('data-observed', 'true');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.15,
+                rootMargin: '0px 0px -40px 0px',
+                root: scrollContainer
+            });
+
+            reveals.forEach(el => observer.observe(el));
+        }
+
+        function setupNavbar() {
+            const navbar = document.getElementById('navbar');
+            const scrollContainer = document.getElementById('smoothScroll');
+            if (scrollContainer) {
+                scrollContainer.addEventListener('scroll', () => {
+                    if (scrollContainer.scrollTop > 80) {
+                        navbar.classList.add('scrolled');
+                    } else {
+                        navbar.classList.remove('scrolled');
+                    }
+                });
+            }
+        }
+
+        function setupThemeToggle() {
+            const toggle = document.getElementById('themeToggle');
+            toggle.addEventListener('click', () => {
+                document.body.classList.toggle('light-mode');
+                toggle.textContent = document.body.classList.contains('light-mode') ? '☀️' : '🌓';
+                localStorage.setItem('theme', document.body.classList.contains('light-mode') ? 'light' : 'dark');
+            });
+            const saved = localStorage.getItem('theme');
+            if (saved === 'light') {
+                document.body.classList.add('light-mode');
+                toggle.textContent = '☀️';
+            }
+        }
+
+        function setupMobileMenu() {
+            const btn = document.getElementById('mobileMenuBtn');
+            const navLinks = document.getElementById('navLinks');
+            btn.addEventListener('click', () => {
+                navLinks.classList.toggle('open');
+            });
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('open');
+                });
+            });
+        }
+
+        function setupContactForm() {
+            const form = document.getElementById('contactForm');
+            if (!form) return;
+
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+
+                const name = document.getElementById('formName').value.trim();
+                const email = document.getElementById('formEmail').value.trim();
+                const message = document.getElementById('formMessage').value.trim();
+
+                if (!name || !email || !message) {
+                    alert('Please fill in all required fields (Name, Email, Message).');
+                    return;
+                }
+
+                if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                    alert('Please enter a valid email address.');
+                    return;
+                }
+
+                const submitButton = form.querySelector('button[type="submit"]');
+                if (submitButton) {
+                    submitButton.disabled = true;
+                    submitButton.textContent = 'Sending...';
+                }
+
+                try {
+                    const formData = new FormData(form);
+                    formData.set('_replyto', email);
+                    formData.set('_subject', `New message from ${name}`);
+
+                    const response = await fetch(form.action, {
+                        method: form.method,
+                        body: formData,
+                        headers: {
+                            'Accept': 'application/json'
+                        }
+                    });
+
+                    if (response.ok) {
+                        alert(`Thank you, ${name}! Your message has been sent successfully. I'll get back to you soon.`);
+                        form.reset();
+                    } else {
+                        throw new Error('Message could not be sent.');
+                    }
+                } catch (error) {
+                    alert('There was a problem sending your message. Please email me directly at enehchidera57@gmail.com.');
+                } finally {
+                    if (submitButton) {
+                        submitButton.disabled = false;
+                        submitButton.textContent = 'Send Message ✉️';
+                    }
+                }
+            });
+        }
+
+        function setupProjectModal() {
+            window.openProjectDetail = openProjectDetail;
+            window.closeProjectModal = closeProjectModal;
+        }
+
+        // Initial reveal trigger
+        setTimeout(setupScrollReveal, 100);
+        setTimeout(setupScrollReveal, 500);
+    </script>
+</body>
+</html>
